@@ -403,6 +403,14 @@
     "featured": false
   },
   {
+    "name": "StatementDrop",
+    "url": "https://statementdrop.com/revolut-statement",
+    "description": "Convert Revolut bank statement PDFs to Excel or CSV locally in your browser, with per-currency balance reconciliation and no file uploads.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1816,7 +1824,7 @@
     "name": "Chipss Audio Tools",
     "pricing": "Free",
     "url": "https://music.chipss.cc/"
-    },
+  },
   {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
